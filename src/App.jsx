@@ -1,5 +1,5 @@
 import photo from './assets/santiago-otalora.webp'
-import { about, cases, links, profile, skills } from './content.js'
+import { about, availability, cases, links, profile, skills } from './content.js'
 
 const isExternal = (href) => href.startsWith('https://')
 
@@ -165,6 +165,9 @@ function About() {
           {about.map((text) => (
             <p key={text} className="mt-4 max-w-[56ch] text-lg leading-relaxed">{text}</p>
           ))}
+          <p className="mt-6 max-w-[56ch] border-t border-line pt-3 font-mono text-sm leading-relaxed">
+            {availability}
+          </p>
         </div>
         <img
           src={photo}
@@ -189,20 +192,19 @@ function About() {
 function Contact() {
   const [email, ...others] = links
   return (
-    <footer id="contacto" className="mt-24 bg-ink text-sheet sm:mt-32">
-      <div className="shell py-16 sm:py-24">
-        <h2 className="section-title">Contacto</h2>
-        <p className="mt-4 max-w-[56ch] text-lg leading-relaxed">
-          Estoy en Bogotá. La forma más directa de escribirme es por correo.
-        </p>
-        <p className="mt-8 text-[clamp(1.25rem,4.6vw,2.75rem)] font-semibold tracking-[-0.02em] wrap-anywhere">
-          <Link href={email.href}>{email.text}</Link>
-        </p>
-        <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3 font-mono text-sm">
-          {others.map(({ label, href }) => (
-            <li key={label}><Link href={href}>{label}</Link></li>
-          ))}
-        </ul>
+    <footer id="contacto" className="mt-20 bg-ink text-sheet sm:mt-24">
+      <div className="shell py-8 sm:py-10">
+        <h2 className="font-mono text-sm">Contacto</h2>
+        <div className="mt-2 flex flex-wrap items-baseline justify-between gap-x-10 gap-y-4">
+          <p className="text-[clamp(1.25rem,3.4vw,2.125rem)] leading-tight font-semibold tracking-[-0.02em] wrap-anywhere">
+            <Link href={email.href}>{email.text}</Link>
+          </p>
+          <ul className="flex flex-wrap gap-x-8 gap-y-3 font-mono text-sm">
+            {others.map(({ label, href }) => (
+              <li key={label}><Link href={href}>{label}</Link></li>
+            ))}
+          </ul>
+        </div>
       </div>
     </footer>
   )

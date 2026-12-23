@@ -86,9 +86,12 @@ export const cases = [
 ]
 
 export const about = [
-  'Soy Ingeniero de Sistemas de la Universidad Distrital (2026). Trabajo en backend con Node.js y TypeScript, y en frontend con Angular y React.',
+  'Soy Ingeniero de Sistemas de la Universidad Distrital (2026) y Técnico en Programación de Software del SENA. Trabajo en backend con Node.js y TypeScript, y en frontend con Angular y React.',
   'Me interesan la calidad del código y la seguridad: validación de datos, roles y permisos, pruebas y despliegues reproducibles.',
 ]
+
+export const availability =
+  'Disponible para oportunidades como desarrollador junior en Bogotá.'
 
 export const skills = [
   ['Backend', 'Node.js, TypeScript, JavaScript, Express, Prisma, Zod, JWT, SQL (MySQL)'],
