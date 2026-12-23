@@ -1,3 +1,4 @@
+import photo from './assets/santiago-otalora.webp'
 import { about, cases, links, profile, skills } from './content.js'
 
 const isExternal = (href) => href.startsWith('https://')
@@ -143,14 +144,23 @@ function Cases() {
 function About() {
   return (
     <section id="sobre-mi" aria-labelledby="sobre-mi-titulo" className="shell pt-24 sm:pt-32">
-      <div className="grid gap-x-16 gap-y-12 lg:grid-cols-2">
+      <div className="grid gap-x-10 gap-y-10 sm:grid-cols-[11rem_1fr] lg:grid-cols-[13rem_1fr_1fr] lg:gap-x-12">
         <div>
           <h2 id="sobre-mi-titulo" className="section-title">Sobre mí</h2>
           {about.map((text) => (
             <p key={text} className="mt-4 max-w-[56ch] text-lg leading-relaxed">{text}</p>
           ))}
         </div>
-        <div>
+        <img
+          src={photo}
+          alt="Foto de Santiago Otalora Leguizamo"
+          width="640"
+          height="800"
+          loading="lazy"
+          decoding="async"
+          className="h-auto w-44 self-start border border-ink bg-sheet p-1.5 grayscale sm:order-first sm:w-full"
+        />
+        <div className="sm:col-span-2 lg:col-span-1">
           <h2 className="section-title">Habilidades</h2>
           <dl className="mt-4 border-b border-line">
             {skills.map(([label, value]) => <Fact key={label} label={label}>{value}</Fact>)}

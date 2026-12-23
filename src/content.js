@@ -46,9 +46,9 @@ export const cases = [
     id: 'caso-02',
     number: '02',
     confidential: true,
-    title: 'Sistema de información para una entidad del sector social/educativo',
+    title: 'Gestión de beneficiarios y ayudas para una entidad social/educativa',
     summary:
-      'Trabajo como desarrollador backend en un sistema a la medida. Está en cierre y pruebas con el cliente.',
+      'Sistema de información para gestionar beneficiarios y ayudas de una entidad del sector social/educativo. Está en cierre y pruebas con el cliente.',
     facts: [
       ['Tipo', 'Proyecto para cliente'],
       ['Rol', 'Backend'],
@@ -62,9 +62,9 @@ export const cases = [
     id: 'caso-03',
     number: '03',
     confidential: true,
-    title: 'Aplicación interna de gestión de producción para una empresa de manufactura',
+    title: 'Organizador de proyectos y tareas para una empresa de manufactura',
     summary:
-      'Participé en el desarrollo, sobre todo en backend, y también en el despliegue y el soporte. Está entregada y en soporte, con una adopción inicial parcial.',
+      'Aplicación interna para organizar proyectos, tareas y recursos de una empresa de manufactura. Entregada, en soporte y con adopción inicial parcial.',
     facts: [
       ['Tipo', 'Proyecto para cliente'],
       ['Rol', 'Backend, despliegue y soporte'],
