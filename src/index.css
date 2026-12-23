@@ -1,0 +1,70 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-serif: 'Literata Variable', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --color-paper: #e9ede8;
+  --color-sheet: #f8f9f6;
+  --color-ink: #17211e;
+  --color-muted: #4b5852;
+  --color-line: #b5c0b9;
+  --color-accent: #0e5a47;
+  --color-stamp: #a3271c;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 1.5rem;
+  }
+  body {
+    @apply bg-paper font-serif text-ink antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+  ::selection {
+    @apply bg-accent text-sheet;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .label {
+    @apply font-mono text-[0.8125rem] text-muted;
+  }
+  .section-title {
+    @apply text-3xl font-semibold tracking-[-0.02em] sm:text-4xl;
+  }
+  .navlink {
+    @apply py-1.5 underline-offset-4 hover:underline;
+  }
+  .link {
+    @apply underline decoration-1 underline-offset-4 hover:decoration-2;
+  }
+  .skip {
+    @apply sr-only bg-ink px-4 py-3 font-mono text-sm text-sheet focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-10 focus:px-4 focus:py-3;
+  }
+
+  /* Carpeta de archivo: la pestaña se monta sobre el borde del cuerpo */
+  .folder-tab {
+    @apply relative z-1 -mb-px w-fit border border-b-0 border-ink bg-sheet px-5 py-2 font-mono text-sm font-medium sm:px-8;
+  }
+  .folder-body {
+    @apply border border-ink bg-sheet;
+  }
+  .stamp {
+    @apply mb-5 w-fit -rotate-1 border-2 border-stamp px-3 py-1 font-mono text-sm font-medium text-stamp;
+  }
+  .redacted {
+    @apply inline-block h-4 w-36 bg-ink align-middle;
+  }
+}
