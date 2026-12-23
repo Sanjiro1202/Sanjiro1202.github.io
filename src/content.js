@@ -1,3 +1,5 @@
+import epsPortada from './assets/eps-portada.webp'
+
 export const profile = {
   name: 'Santiago Otalora Leguizamo',
   role: 'Desarrollador full-stack junior',
@@ -33,6 +35,13 @@ export const cases = [
       'Triaje de enfermería: formulario y visualización.',
       'Integración del frontend con los endpoints de los servicios.',
     ],
+    figure: {
+      src: epsPortada,
+      width: 1200,
+      height: 1075,
+      alt: 'Portada del frontend académico Cuidarte EPS: mensaje «Cuidando tu salud con confianza», botón para iniciar sesión y cuatro tarjetas de servicios: hospitalizaciones, urgencias, atención médica especializada y medicamentos.',
+      caption: 'Portada del frontend académico (captura local). Proyecto académico sin demo funcional.',
+    },
     stack: [
       'React 19', 'Vite', 'Tailwind CSS', 'React Router', 'axios', 'FullCalendar', 'Vitest',
       'FastAPI', 'SQLAlchemy', 'Supabase',

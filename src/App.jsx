@@ -74,7 +74,7 @@ function Header() {
 }
 
 function Case({ item }) {
-  const { id, number, title, summary, facts, confidential, work, workLabel, learned, stack, link } = item
+  const { id, number, title, summary, facts, confidential, work, workLabel, learned, figure, stack, link } = item
   return (
     <article aria-labelledby={id} className="folder">
       <p className="folder-tab">Caso {number}</p>
@@ -100,6 +100,21 @@ function Case({ item }) {
               <h4 className="mt-8 font-semibold">Qué aprendí</h4>
               <p className="mt-2 max-w-[60ch] leading-relaxed">{learned}</p>
             </>
+          )}
+
+          {figure && (
+            <figure className="mt-8 max-w-[60ch]">
+              <img
+                src={figure.src}
+                alt={figure.alt}
+                width={figure.width}
+                height={figure.height}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-full border border-ink bg-sheet p-1.5"
+              />
+              <figcaption className="label mt-2">{figure.caption}</figcaption>
+            </figure>
           )}
 
           <h4 className="mt-8 font-semibold">Tecnologías</h4>
