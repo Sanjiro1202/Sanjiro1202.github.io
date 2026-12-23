@@ -74,7 +74,7 @@ function Header() {
 }
 
 function Case({ item }) {
-  const { id, number, title, summary, facts, confidential, work, workLabel, learned, figure, stack, link } = item
+  const { id, number, title, summary, facts, confidential, work, workLabel, learned, figure, gallery, stack, link } = item
   return (
     <article aria-labelledby={id} className="folder">
       <p className="folder-tab">Caso {number}</p>
@@ -114,6 +114,34 @@ function Case({ item }) {
                 className="h-auto w-full border border-ink bg-sheet p-1.5"
               />
               <figcaption className="label mt-2">{figure.caption}</figcaption>
+            </figure>
+          )}
+
+          {gallery && (
+            <figure className="mt-6 max-w-[60ch]">
+              <ul className="grid gap-4 sm:grid-cols-2">
+                {gallery.items.map(({ src, width, height, label, alt }) => (
+                  <li key={label}>
+                    <a href={src} target="_blank" rel="noopener noreferrer" className="group block">
+                      {/* La miniatura recorta el pie de página; el enlace abre la captura completa */}
+                      <img
+                        src={src}
+                        alt={alt}
+                        width={width}
+                        height={height}
+                        loading="lazy"
+                        decoding="async"
+                        className="aspect-[8/5] h-auto w-full border border-ink bg-sheet object-cover object-top p-1"
+                      />
+                      <span className="mt-1.5 block font-mono text-sm underline decoration-1 underline-offset-4 group-hover:decoration-2">
+                        {label}
+                      </span>
+                      <span className="sr-only"> (se abre en otra pestaña)</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <figcaption className="label mt-3">{gallery.caption}</figcaption>
             </figure>
           )}
 

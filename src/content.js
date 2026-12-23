@@ -1,4 +1,8 @@
 import epsPortada from './assets/eps-portada.webp'
+import epsAgenda from './assets/eps-medico-agenda.webp'
+import epsCitas from './assets/eps-paciente-citas.webp'
+import epsTriaje from './assets/eps-enfermeria-triage.webp'
+import epsUsuarios from './assets/eps-talento-humano.webp'
 
 export const profile = {
   name: 'Santiago Otalora Leguizamo',
@@ -40,7 +44,40 @@ export const cases = [
       width: 1200,
       height: 1075,
       alt: 'Portada del frontend académico Cuidarte EPS: mensaje «Cuidando tu salud con confianza», botón para iniciar sesión y cuatro tarjetas de servicios: hospitalizaciones, urgencias, atención médica especializada y medicamentos.',
-      caption: 'Portada del frontend académico (captura local). Proyecto académico sin demo funcional.',
+      caption: 'Portada del frontend académico (captura local). Proyecto académico sin uso en producción ni demo funcional.',
+    },
+    gallery: {
+      caption: 'Vistas internas del frontend con datos de ejemplo (capturas locales, sin demo funcional).',
+      items: [
+        {
+          src: epsAgenda,
+          width: 1200,
+          height: 1135,
+          label: 'Agenda médica',
+          alt: 'Captura de la agenda médica con citas de ejemplo',
+        },
+        {
+          src: epsCitas,
+          width: 1200,
+          height: 1062,
+          label: 'Citas del paciente',
+          alt: 'Captura de la lista de citas de un paciente con datos de ejemplo',
+        },
+        {
+          src: epsTriaje,
+          width: 1200,
+          height: 1205,
+          label: 'Triaje',
+          alt: 'Captura de la tabla de triajes de enfermería con datos de ejemplo',
+        },
+        {
+          src: epsUsuarios,
+          width: 1200,
+          height: 750,
+          label: 'Gestión de usuarios',
+          alt: 'Captura de la gestión de usuarios de Talento Humano con datos de ejemplo',
+        },
+      ],
     },
     stack: [
       'React 19', 'Vite', 'Tailwind CSS', 'React Router', 'axios', 'FullCalendar', 'Vitest',
